@@ -32,3 +32,41 @@ Resources documented here link to free public tools. The tools themselves are su
 ## Contributing
 
 If you have suggestions for additional calculator resources or data sources to document, please open an issue or PR.
+
+## Solar Calculation at [Jouleio](https://jouleio.com/)
+
+### Solar Production
+Annual production (kWh) = System size (kW) × Peak sun hours/day × 365 × 0.85 (system efficiency)
+
+### Solar Payback
+Payback (years) = Net system cost / Annual savings
+
+Where:
+- Net cost = Gross cost − 30% federal ITC − state incentives
+- Annual savings = Production × kWh rate
+
+### Federal Incentives (Inflation Reduction Act)
+- 30% Investment Tax Credit through 2032
+- Battery storage qualifies (≥3 kWh capacity)
+- No income limits
+
+### State Programs (per DSIRE)
+- California: SGIP (battery rebates)
+- New York: NY-Sun + 25% state ITC
+- Massachusetts: SMART solar program
+- Each state's program at [DSIRE database](https://www.dsireusa.org/)
+
+### EV Charging Cost
+Cost = Battery capacity (kWh) × charging efficiency (~88%) × kWh rate
+Hawaii ($0.32/kWh) vs Washington ($0.08/kWh) = ~$430/yr swing for typical EV
+
+## Authoritative Sources
+- [NREL PVWatts](https://pvwatts.nrel.gov/)
+- [NREL NSRDB](https://nsrdb.nrel.gov/)
+- [DOE Federal Solar Tax Credit](https://www.energy.gov/eere/solar/homeowners-guide-federal-tax-credit-solar-photovoltaics)
+- [DSIRE — State Incentives](https://www.dsireusa.org/)
+- [EIA Electricity](https://www.eia.gov/electricity/)
+- [NABCEP Certified Installers](https://www.nabcep.org/find-a-certified-professional/)
+
+For installation, always work with NABCEP-Certified PV Installation Professionals. Visit [https://jouleio.com/](https://jouleio.com/) for calculators.
+

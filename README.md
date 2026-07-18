@@ -8,6 +8,15 @@
 
 This repository documents resources related to free online calculators in the relevant niche. The main tool referenced is hosted at [https://jouleio.com/](https://jouleio.com/).
 
+## Try the Calculators
+
+Free, no-signup solar tools that use the data sources documented here:
+
+- [Solar Panel Calculator](https://jouleio.com/solar-panel-calculator/)
+- [Solar Payback Calculator](https://jouleio.com/solar-payback-calculator/)
+- [Solar Savings Calculator](https://jouleio.com/solar-savings-calculator/)
+- [Electricity Cost Calculator](https://jouleio.com/electricity-cost-calculator/)
+
 ## Data Sources
 
 The calculators referenced use authoritative data sources:

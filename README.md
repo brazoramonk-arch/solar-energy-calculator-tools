@@ -79,3 +79,4 @@ Hawaii ($0.32/kWh) vs Washington ($0.08/kWh) = ~$430/yr swing for typical EV
 
 For installation, always work with NABCEP-Certified PV Installation Professionals. Visit [https://jouleio.com/](https://jouleio.com/) for calculators.
 
+> **Federal credit status (updated 2026-09-17):** the residential clean energy credit (§25D), the energy efficient home improvement credit (§25C) and the clean vehicle credits (§30D/§25E) ended for property/vehicles acquired after 2025 under the One Big Beautiful Bill Act; the EV charger credit (§30C) ended after June 30, 2026. Any federal credit fields in this dataset are historical.
